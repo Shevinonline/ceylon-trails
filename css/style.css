@@ -1243,6 +1243,7 @@ p {
 }
 
 @media (forced-colors: active) {
+
     .package-card,
     .package-cta {
         border: 1px solid ButtonBorder;
@@ -1436,13 +1437,11 @@ p {
     --fade-size: 40px;
     --fade-start: 0px;
     --fade-end: 0px;
-    mask-image: linear-gradient(
-        to right,
-        transparent 0%,
-        black var(--fade-start),
-        black calc(100% - var(--fade-end)),
-        transparent 100%
-    );
+    mask-image: linear-gradient(to right,
+            transparent 0%,
+            black var(--fade-start),
+            black calc(100% - var(--fade-end)),
+            transparent 100%);
     transition:
         --fade-start 0.25s ease,
         --fade-end 0.25s ease;
@@ -1504,13 +1503,11 @@ p {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: linear-gradient(
-        180deg,
-        rgba(10, 24, 20, 0.04) 0%,
-        rgba(10, 24, 20, 0.14) 42%,
-        rgba(9, 22, 18, 0.56) 72%,
-        rgba(8, 19, 15, 0.90) 100%
-    );
+    background: linear-gradient(180deg,
+            rgba(10, 24, 20, 0.04) 0%,
+            rgba(10, 24, 20, 0.14) 42%,
+            rgba(9, 22, 18, 0.56) 72%,
+            rgba(8, 19, 15, 0.90) 100%);
 }
 
 .destination-index {
@@ -1651,6 +1648,7 @@ p {
 }
 
 @media (forced-colors: active) {
+
     .destination-nav-btn,
     .destination-card {
         border: 1px solid ButtonBorder;
@@ -2074,6 +2072,7 @@ p {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .district-shape,
     .detail-image-wrap img {
         transition: none;
@@ -2499,7 +2498,7 @@ p {
 }
 
 .final-cta-background {
-    background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85");
+    background-image: url("https://images.unsplash.com/photo-1711100360031-24aaccbcd408?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
     background-size: cover;
     background-position: center 55%;
 }
